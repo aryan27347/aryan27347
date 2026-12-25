@@ -16,28 +16,69 @@
 ## 🛠 Tech Stack
 
 ### 🚀 Frontend
-- Angular  
+- Angular
+- Next.js  
 - React.js  
 - TypeScript  
 - JavaScript (ES6+)  
 - HTML5  
 - CSS3 / SCSS  
+- Bootstrap  
+- Tailwind  
 
 ### ⚙️ Backend
 - Node.js  
 - Express.js  
+- Python  
+- FastAPI  
+- Pydantic  
+- SQLAlchemy  
+- REST APIs  
 - PHP  
 
 ### 🗄 Database
 - MySQL  
+- PostgreSQL (Basic)  
 - SQL  
+
+### 🧠 State Management
+- RxJS  
+- NgRx  
+- Angular Signals  
+- Redux  
+
+### 🏗 Architecture
+- Monorepo (Nx)  
+- Micro Frontends  
+- SPA Development  
+
+### 🌐 Infrastructure & Web
+- Network Protocols (Basic)  
+- Hosting (Basic)  
+- Domains (Basic)  
+- CDN (Basic)  
+
+### 🤖 AI & Productivity
+- ChatGPT  
+- Claude  
+- Gemini  
+- GitHub Copilot  
 
 ### 🔧 Tools & DevOps
 - Git  
 - GitHub  
 - Bitbucket  
 - Azure DevOps  
+- Angular CLI  
 - CLI  
+- VS Code  
+- WebStorm  
+- Jenkins  
+- Docker  
+
+### 📋 Methodologies
+- Agile  
+- Scrum  
 
 ---
 
